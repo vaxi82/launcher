@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Brigada">
@@ -183,7 +183,7 @@ if ('serviceWorker' in navigator) {
   }
 
   document.addEventListener('touchstart', e => {
-    if (actualizando || e.touches.length !== 1) return;
+    if (actualizando || window.ajustesAbiertos || e.touches.length !== 1) return;
     if (window.scrollY <= 0) {
       inicioY = e.touches[0].clientY;
       siguiendo = true;
@@ -226,7 +226,7 @@ document.addEventListener("visibilitychange", () => {
   if (document.hidden) {
     tiempoOculto = Date.now();
   } else {
-    if (tiempoOculto && (Date.now() - tiempoOculto) > 60000) {
+    if (tiempoOculto && (Date.now() - tiempoOculto) > 60000 && !window.ajustesAbiertos) {
       window.location.href = "https://vaxi82.github.io/launcher/";
     }
     tiempoOculto = null;
@@ -234,5 +234,7 @@ document.addEventListener("visibilitychange", () => {
 });
 </script>
 
+<script src="jsQR.js"></script>
+<script src="config.js"></script>
 </body>
 </html>

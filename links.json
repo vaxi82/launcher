@@ -1,0 +1,41 @@
+{
+  "actualizado": 0,
+  "botones": {
+    "axon": [
+      {
+        "desde": "",
+        "url": "https://segpubcat.eur.evidence.com/axon/device/device-search?models=taser_body_cam%2Ctaser_body_cam_2%2Ctaser_body_cam_3%2Caxon_body_cam_4%2Ctaser_axon_lxcie%2Ctaser_axon_flex_2%2Ctaser_axon_flex_2_ctrl%2Cflex_pov_module&status2=lost%2Crma%2Cstolen%2Cempty%2Cspent%2Cassigned%2Cinstock%2Cintest%2Creview%2Crelinquished%2Cinevidence%2Cderegistering%2Cscrapped&errorStatus=critical%2Cgood%2Cmajor%2Cminor%2Cnone&type=body-worn&homeId=ef07ed53-408a-4363-ac98-9826ae221ec4&homeName=ABM"
+      }
+    ],
+    "balistic": [
+      {
+        "desde": "",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=5IJ0qb4dJUyik3gOc3n0niAcJ-nHf9hBsq5xpGjE_kNUNVJIU0dQWFBIVlFZS1RPWk5DUDJMTk03UiQlQCNjPTEkJUAjdD1n&origin=QRCode"
+      },
+      {
+        "desde": "2027-01-01T00:00",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=5IJ0qb4dJUyik3gOc3n0niAcJ-nHf9hBsq5xpGjE_kNUQ0pGWlpVTUJDWU5OWFREM1paWEwxQUIxRSQlQCNjPTEkJUAjdD1n&origin=QRCode"
+      }
+    ],
+    "armament": [
+      {
+        "desde": "",
+        "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=5IJ0qb4dJUyik3gOc3n0niAcJ-nHf9hBsq5xpGjE_kNUQlJQSldCMDEzNjFZTFo5OFdYVjBHNTRVUCQlQCN0PWcu&origin=QRCode"
+      },
+      {
+        "desde": "2027-01-01T00:00",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=5IJ0qb4dJUyik3gOc3n0niAcJ-nHf9hBsq5xpGjE_kNUMzdQWU5SQk45N0lUNUwzOUI2SjVTNFhOVyQlQCNjPTEkJUAjdD1n&origin=QRCode"
+      }
+    ],
+    "vehicle": [
+      {
+        "desde": "",
+        "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=5IJ0qb4dJUyik3gOc3n0niAcJ-nHf9hBsq5xpGjE_kNUNUNNNzBLUEFDUzJaVjkxQzhMU0hQUDdMTiQlQCN0PWcu&origin=QRCode"
+      },
+      {
+        "desde": "2027-01-01T00:00",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=5IJ0qb4dJUyik3gOc3n0niAcJ-nHf9hBsq5xpGjE_kNUQkZET1dDU0JSOVZKNVhKMDNMTlBDN1dBNSQlQCNjPTEkJUAjdD1n&origin=QRCode"
+      }
+    ]
+  }
+}

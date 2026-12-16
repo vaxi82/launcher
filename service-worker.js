@@ -1,10 +1,13 @@
-const CACHE_NAME = "app-v5"; // Subir el número cuando se quiera forzar una limpieza de caché
+const CACHE_NAME = "app-v7"; // Subir el número cuando se quiera forzar una limpieza de caché
 
 const ARCHIVOS = [
   "/launcher/",
   "/launcher/index.html",
   "/launcher/icon.png",
-  "/launcher/manifest.json"
+  "/launcher/manifest.json",
+  "/launcher/links.json",
+  "/launcher/config.js",
+  "/launcher/jsQR.js"
 ];
 
 self.addEventListener("install", e => {
@@ -30,7 +33,10 @@ self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
   const esHTML = e.request.mode === "navigate" ||
                  url.pathname.endsWith(".html") ||
-                 url.pathname.endsWith("/");
+                 url.pathname.endsWith("/") ||
+                 url.pathname.endsWith("config.js") ||
+                 url.pathname.endsWith("links.json");
+  if (url.origin !== self.location.origin) return;
 
   if (esHTML) {
     // Network First: siempre intenta la versión más reciente (saltándose la caché HTTP del navegador)
@@ -38,10 +44,10 @@ self.addEventListener("fetch", e => {
       fetch(e.request, { cache: "reload" })
         .then(response => {
           const copia = response.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put(e.request, copia));
+          caches.open(CACHE_NAME).then(cache => cache.put(url.pathname.endsWith("links.json") ? url.pathname : e.request, copia));
           return response;
         })
-        .catch(() => caches.match(e.request).then(r => r || caches.match("/launcher/index.html")))
+        .catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("/launcher/index.html")))
     );
   } else {
     // Cache First para imágenes y otros recursos (se vuelve a guardar si se ha borrado)
